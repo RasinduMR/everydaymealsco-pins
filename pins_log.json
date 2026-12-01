@@ -851,6 +851,231 @@
    "link": "https://everydaymealsco.netlify.app/#books",
    "board": "Budget Meals for Families",
    "when": "2026-12-06 21:30"
+  },
+  {
+   "file": "p59_cheap_family_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b3_10",
+    "b3_15",
+    "b3_19",
+    "b3_21",
+    "b3_22",
+    "b3_13"
+   ],
+   "title": "6 Cheap Family Dinners Under $10 + Free Weekly Meal Plan for Families on a Budget",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-07 02:30"
+  },
+  {
+   "file": "p60_buffalo_pasta_card",
+   "style": "card",
+   "recipes": [
+    "b3_07"
+   ],
+   "title": "Buffalo Chicken Pasta for a Big Family: Feeds 6 for About $9 in One Pot",
+   "link": "https://everydaymealsco.netlify.app/recipes/buffalo-chicken-pasta.html",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-07 05:30"
+  },
+  {
+   "file": "p61_busy_parents_week",
+   "style": "weekplan",
+   "recipes": [
+    "b1_02",
+    "b1_05",
+    "b1_11",
+    "b1_14",
+    "b1_15",
+    "b1_16",
+    "b1_22"
+   ],
+   "title": "20-Minute Dinners for Busy Parents: Free 7-Day Meal Plan for Hectic December Weeknights",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-07 06:30"
+  },
+  {
+   "file": "p62_lentil_soup_mealprep_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "b2_25"
+   ],
+   "title": "Sunday Meal Prep Soup: One Pot of Italian Sausage and Lentil Soup Makes 8 Lunches",
+   "link": "https://everydaymealsco.netlify.app/recipes/italian-sausage-and-lentil-soup.html",
+   "board": "Meal Prep Ideas for the Week",
+   "when": "2026-12-07 08:30"
+  },
+  {
+   "file": "p63_picky_kids_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_13",
+    "b1_10",
+    "b1_15",
+    "b1_22",
+    "b3_09",
+    "b3_17",
+    "b2_18",
+    "b3_03",
+    "b1_09",
+    "b3_10"
+   ],
+   "title": "10 Easy Kid-Friendly Dinners Picky Eaters Actually Love: Family Meals with No Battles",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-07 21:30"
+  },
+  {
+   "file": "p64_takeout_at_home_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_02",
+    "b1_21",
+    "b1_12",
+    "b1_09",
+    "b2_24",
+    "b4_15"
+   ],
+   "title": "6 Fakeout Takeout Dinners: Cheap Better-Than-Takeout Recipes for Families on a Budget",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-08 02:30"
+  },
+  {
+   "file": "p65_korean_beef_beginner_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b1_25"
+   ],
+   "title": "Easy First Recipe for Beginners: 17-Minute Korean Ground Beef Bowls in One Skillet",
+   "link": "https://everydaymealsco.netlify.app/recipes/korean-ground-beef-bowls.html",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-08 05:30"
+  },
+  {
+   "file": "p66_big_family_week",
+   "style": "weekplan",
+   "recipes": [
+    "b2_09",
+    "b2_19",
+    "b2_05",
+    "b2_20",
+    "b2_10",
+    "b2_18",
+    "b2_21"
+   ],
+   "title": "A Week of Big-Batch Dinners for Big Families: Free 7-Day Freezer Meal Plan That Feeds 6 to 8",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-08 06:30"
+  },
+  {
+   "file": "p67_breakfast_burritos_card",
+   "style": "card",
+   "recipes": [
+    "b2_15"
+   ],
+   "title": "Make-Ahead Christmas Morning Breakfast Burritos: Freezer-Friendly, Makes 10",
+   "link": "https://everydaymealsco.netlify.app/recipes/make-ahead-breakfast-burritos.html",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-08 08:30"
+  },
+  {
+   "file": "p68_holiday_hosting_info",
+   "style": "infolist",
+   "recipes": [
+    "b2_11",
+    "b2_09",
+    "b2_14",
+    "b2_04",
+    "b2_05",
+    "b2_10",
+    "b2_13",
+    "b2_16",
+    "b2_02",
+    "b2_08"
+   ],
+   "title": "10 Easy Make-Ahead Dinners for Holiday Guests: Christmas Week Crowd-Pleasers That Serve 6 to 8",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-08 21:30"
+  },
+  {
+   "file": "p69_busy_mom_20min_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_05",
+    "b1_06",
+    "b1_14",
+    "b1_23",
+    "b1_11",
+    "b1_15"
+   ],
+   "title": "6 Quick Dinners for Busy Moms on the Table in 20 Minutes + Free Weekly Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-09 02:30"
+  },
+  {
+   "file": "p70_quesadillas_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_18"
+   ],
+   "title": "Crispy Black Bean Quesadillas for About $6: Easy Cheap Dinner for College Students and Beginners",
+   "link": "https://everydaymealsco.netlify.app/recipes/crispy-black-bean-quesadillas.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-09 05:30"
+  },
+  {
+   "file": "p71_christmas_week_plan",
+   "style": "weekplan",
+   "recipes": [
+    "b1_03",
+    "b3_16",
+    "b2_11",
+    "b2_04",
+    "b2_15",
+    "b3_22",
+    "b2_20"
+   ],
+   "title": "Christmas Week Dinner Plan: 7 Easy Dinners from Busy Weeknights to Christmas Eve and Leftovers",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-09 06:30"
+  },
+  {
+   "file": "p72_christmas_freezer_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b2_cover"
+   ],
+   "title": "Make-Ahead Christmas Freezer Meals: Freeze Now and Relax on Christmas Week (25 Easy Recipes)",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-09 08:30"
+  },
+  {
+   "file": "p73_nye_dinner_for_two_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_18",
+    "b1_03",
+    "b1_19",
+    "b1_24",
+    "b4_17",
+    "b1_23",
+    "b1_05",
+    "b1_11",
+    "b4_16",
+    "b4_18"
+   ],
+   "title": "10 Easy Dinners for Two at Home: Cozy New Year's Eve Date Night Ideas for Couples",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-09 21:30"
   }
  ]
 }
