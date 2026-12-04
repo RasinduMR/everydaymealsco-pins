@@ -1076,6 +1076,231 @@
    "link": "https://everydaymealsco.netlify.app/#books",
    "board": "30 Minute Dinner Recipes",
    "when": "2026-12-09 21:30"
+  },
+  {
+   "file": "p74_xmas_week_crockpot_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_01",
+    "b2_02",
+    "b2_04",
+    "b2_05",
+    "b2_06",
+    "b2_03"
+   ],
+   "title": "6 Dump and Go Crockpot Dinners for Busy Christmas Week Nights + Free Weekly Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-10 02:30"
+  },
+  {
+   "file": "p75_goulash_big_family_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_12"
+   ],
+   "title": "Old-Fashioned American Goulash for About $9: One-Pot Ground Beef Dinner That Feeds 8",
+   "link": "https://everydaymealsco.netlify.app/recipes/old-fashioned-american-goulash.html",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-10 05:30"
+  },
+  {
+   "file": "p76_quick_cheap_week",
+   "style": "weekplan",
+   "recipes": [
+    "b3_02",
+    "b3_05",
+    "b3_08",
+    "b3_10",
+    "b3_15",
+    "b3_20",
+    "b3_21"
+   ],
+   "title": "Quick and Cheap Week of Dinners: 7 Family Meals for About $10 Each (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-10 06:30"
+  },
+  {
+   "file": "p77_busy_december_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b1_cover"
+   ],
+   "title": "30-Minute Dinners for Busy December Weeknights: 25 Easy Recipes for Working Parents",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-10 08:30"
+  },
+  {
+   "file": "p78_hp_meal_prep_info",
+   "style": "infolist",
+   "recipes": [
+    "b4_11",
+    "b4_12",
+    "b4_13",
+    "b4_14",
+    "b4_15",
+    "b4_16",
+    "b4_17",
+    "b4_18",
+    "b4_19",
+    "b4_24"
+   ],
+   "title": "10 High-Protein Dinners for Meal Prep and Gym Days (30g+ Protein Each)",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "High Protein Meals",
+   "when": "2026-12-10 21:30"
+  },
+  {
+   "file": "p79_xmas_soups_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_20",
+    "b1_16",
+    "b3_19",
+    "b3_04",
+    "b3_24",
+    "b2_21"
+   ],
+   "title": "6 Big-Pot Christmas Week Soups: Cozy Soup Season Dinners That Feed a Crowd",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-11 02:30"
+  },
+  {
+   "file": "p80_chicken_fried_rice_card",
+   "style": "card",
+   "recipes": [
+    "b1_21"
+   ],
+   "title": "Better-Than-Takeout Chicken Fried Rice: 22-Minute Kid-Friendly Dinner Picky Eaters Love",
+   "link": "https://everydaymealsco.netlify.app/recipes/better-than-takeout-chicken-fried-rice.html",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-11 05:30"
+  },
+  {
+   "file": "p81_beginner_ground_beef_week",
+   "style": "weekplan",
+   "recipes": [
+    "b1_25",
+    "b1_04",
+    "b1_10",
+    "b3_09",
+    "b3_12",
+    "b1_20",
+    "b3_16"
+   ],
+   "title": "Easy Ground Beef Week: 7 Simple Dinners for Beginners and College Students (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-11 06:30"
+  },
+  {
+   "file": "p82_lasagna_new_year_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b4_25"
+   ],
+   "title": "Cottage Cheese Lasagna Bake: Cozy High-Protein Dinner for Your New Year Reset (42g Protein)",
+   "link": "https://everydaymealsco.netlify.app/recipes/cottage-cheese-lasagna-bake.html",
+   "board": "Healthy Dinner Recipes",
+   "when": "2026-12-11 08:30"
+  },
+  {
+   "file": "p83_new_parents_freezer_info",
+   "style": "infolist",
+   "recipes": [
+    "b2_09",
+    "b2_10",
+    "b2_12",
+    "b2_15",
+    "b2_17",
+    "b2_18",
+    "b2_19",
+    "b2_22",
+    "b2_23",
+    "b2_24"
+   ],
+   "title": "10 Freezer Meals to Make Before Baby Arrives: Easy Make-Ahead Dinners for New Parents",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-11 21:30"
+  },
+  {
+   "file": "p84_20min_beef_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_25",
+    "b1_04",
+    "b1_02",
+    "b1_10",
+    "b4_11",
+    "b1_20"
+   ],
+   "title": "6 Quick Ground Beef Dinners in 20 Minutes for Busy Moms + Free Weekly Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-12 02:30"
+  },
+  {
+   "file": "p85_pork_chops_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_14"
+   ],
+   "title": "Smothered Pork Chops and Rice for About $10: Cozy Budget Family Dinner in 40 Minutes",
+   "link": "https://everydaymealsco.netlify.app/recipes/smothered-pork-chops-and-rice.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-12 05:30"
+  },
+  {
+   "file": "p86_new_year_meal_prep_week",
+   "style": "weekplan",
+   "recipes": [
+    "b4_01",
+    "b4_02",
+    "b4_06",
+    "b4_10",
+    "b4_13",
+    "b4_09",
+    "b4_08"
+   ],
+   "title": "New Year High-Protein Meal Prep: 7 Sunday Prep Dinners with 30g+ Protein (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Meal Prep Ideas for the Week",
+   "when": "2026-12-12 06:30"
+  },
+  {
+   "file": "p87_korean_beef_one_skillet_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "b1_25"
+   ],
+   "title": "One-Skillet Korean Beef Rice Bowls: 17-Minute Easy Dinner with Hardly Any Dishes",
+   "link": "https://everydaymealsco.netlify.app/recipes/korean-ground-beef-bowls.html",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-12 08:30"
+  },
+  {
+   "file": "p88_christmas_not_turkey_info",
+   "style": "infolist",
+   "recipes": [
+    "b2_04",
+    "b4_14",
+    "b1_18",
+    "b1_03",
+    "b2_09",
+    "b4_17",
+    "b1_19",
+    "b2_02",
+    "b2_14",
+    "b2_13"
+   ],
+   "title": "10 Easy Christmas Dinner Ideas That Aren't Turkey: Crowd-Pleasers for Big Families",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-12 21:30"
   }
  ]
 }
