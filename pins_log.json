@@ -1301,6 +1301,231 @@
    "link": "https://everydaymealsco.netlify.app/#books",
    "board": "Christmas Dinner Recipes",
    "when": "2026-12-12 21:30"
+  },
+  {
+   "file": "p89_big_family_beef_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_17",
+    "b3_13",
+    "b2_22",
+    "b3_11",
+    "b3_16",
+    "b2_18"
+   ],
+   "title": "6 Big-Family Ground Beef Dinners That Feed 6 to 10: Easy Budget Recipes for Large Families",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-13 02:30"
+  },
+  {
+   "file": "p90_gym_day_hp_info",
+   "style": "infolist",
+   "recipes": [
+    "b4_01",
+    "b4_02",
+    "b4_03",
+    "b4_04",
+    "b4_05",
+    "b4_07",
+    "b4_10",
+    "b4_12",
+    "b4_20",
+    "b4_23"
+   ],
+   "title": "10 High-Protein Meals for Gym Days: Easy Weeknight Recipes with 30g+ Protein Each",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "High Protein Meals",
+   "when": "2026-12-13 05:30"
+  },
+  {
+   "file": "p91_kid_approved_week",
+   "style": "weekplan",
+   "recipes": [
+    "b1_22",
+    "b3_03",
+    "b2_08",
+    "b1_09",
+    "b1_13",
+    "b3_08",
+    "b2_24"
+   ],
+   "title": "Kid-Approved Dinner Week: 7 Easy Family Dinners Picky Eaters Ask For Again (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-13 06:30"
+  },
+  {
+   "file": "p92_holiday_brunch_hash_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "b3_25"
+   ],
+   "title": "Easy Christmas Brunch for Houseguests: One-Pan Potato, Pepper and Egg Hash for About $7",
+   "link": "https://everydaymealsco.netlify.app/recipes/potato-pepper-and-egg-breakfast-hash.html",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-13 08:30"
+  },
+  {
+   "file": "p93_pot_roast_card",
+   "style": "card",
+   "recipes": [
+    "b2_04"
+   ],
+   "title": "Easy Slow Cooker Pot Roast for Christmas Dinner: 15-Minute Prep Crockpot Recipe for Busy Parents",
+   "link": "https://everydaymealsco.netlify.app/recipes/easy-slow-cooker-pot-roast.html",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-13 21:30"
+  },
+  {
+   "file": "p94_freezer_before_christmas_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_23",
+    "b2_07",
+    "b2_12",
+    "b2_15",
+    "b2_16",
+    "b2_14"
+   ],
+   "title": "6 Freezer Meals to Make Before Christmas: Easy Make-Ahead Dinners + Free Weekly Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-14 02:30"
+  },
+  {
+   "file": "p95_cheap_january_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b3_cover"
+   ],
+   "title": "Cheap January Dinners: 25 Budget Family Meals for About $5 to $10 After the Holidays",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-14 05:30"
+  },
+  {
+   "file": "p96_dinners_for_two_week",
+   "style": "weekplan",
+   "recipes": [
+    "b1_06",
+    "b1_08",
+    "b4_08",
+    "b1_12",
+    "b1_19",
+    "b4_16",
+    "b4_14"
+   ],
+   "title": "Dinners for Two All Week: 7 Cozy New Year's Date Night Dinners at Home for Couples (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-14 06:30"
+  },
+  {
+   "file": "p97_one_pan_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_01",
+    "b1_07",
+    "b1_17",
+    "b3_02",
+    "b3_05",
+    "b3_15",
+    "b4_18",
+    "b4_19",
+    "b4_11",
+    "b4_24"
+   ],
+   "title": "10 One-Pan Dinners with Hardly Any Dishes: Easy Sheet Pan and Skillet Recipes for Small Kitchens",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-14 08:30"
+  },
+  {
+   "file": "p98_egg_fried_rice_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_20"
+   ],
+   "title": "Easy Egg Fried Rice for About $5: Cheap 17-Minute Beginner Recipe for College Students",
+   "link": "https://everydaymealsco.netlify.app/recipes/egg-fried-rice.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-14 21:30"
+  },
+  {
+   "file": "p99_kid_chicken_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_21",
+    "b3_01",
+    "b3_06",
+    "b2_01",
+    "b1_24",
+    "b1_11"
+   ],
+   "title": "6 Easy Chicken Dinners Picky Kids Love: Cheesy, Cozy Kid-Friendly Family Recipes",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-15 02:30"
+  },
+  {
+   "file": "p100_lentil_soup_mealprep_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b2_25"
+   ],
+   "title": "Soup Season Meal Prep: Italian Sausage and Lentil Soup Makes 8 Servings for the Week",
+   "link": "https://everydaymealsco.netlify.app/recipes/italian-sausage-and-lentil-soup.html",
+   "board": "Meal Prep Ideas for the Week",
+   "when": "2026-12-15 05:30"
+  },
+  {
+   "file": "p101_week_after_christmas",
+   "style": "weekplan",
+   "recipes": [
+    "b2_05",
+    "b2_20",
+    "b3_22",
+    "b2_13",
+    "b3_19",
+    "b2_06",
+    "b3_23"
+   ],
+   "title": "The Week After Christmas: 7 Easy Big-Batch Dinners for a Full House (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-15 06:30"
+  },
+  {
+   "file": "p102_20min_parents_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_05",
+    "b1_02",
+    "b1_23",
+    "b1_06",
+    "b1_14",
+    "b1_15",
+    "b1_16",
+    "b1_19",
+    "b4_17",
+    "b1_11"
+   ],
+   "title": "10 Dinners in 20 Minutes or Less for Busy Working Parents: Quick Easy Weeknight Recipes",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-15 08:30"
+  },
+  {
+   "file": "p103_baked_ziti_card",
+   "style": "card",
+   "recipes": [
+    "b2_11"
+   ],
+   "title": "Freezer Cheesy Baked Ziti: Make Two, Freeze One Easy Make-Ahead Dinner That Feeds 8",
+   "link": "https://everydaymealsco.netlify.app/recipes/cheesy-baked-ziti.html",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-15 21:30"
   }
  ]
 }
