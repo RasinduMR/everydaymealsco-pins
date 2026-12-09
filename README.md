@@ -15,6 +15,12 @@ Pins send people to https://everydaymealsco.netlify.app (free recipe pages, the 
 - Free guide / week-plan pins → https://everydaymealsco.netlify.app/#free
 - Collection / book pins → https://everydaymealsco.netlify.app/#books
 
+## Christmas ebook (seasonal, promote until 2026-12-25)
+- "The Easy Christmas Cookbook" – 25 new Christmas recipes, $9. Link for every pin about it: https://everydaymealsco.netlify.app/#christmas (never the Gumroad link).
+- `christmas_book.json` lists its 25 recipes (name, section, serves, times, chips, photo). These recipes have no free pages, so pins about them always use the #christmas link.
+- Photos: `photos/xmas_01.jpg` … `photos/xmas_25.jpg` (784x1176, fine for full-bleed hero pins as well as collages) and `photos/xmas_cover.jpg` (book cover, for magazine-style pins).
+- Book sections: Christmas Morning, Starters & Sides, The Main Event, Sweet Endings, The Day After. It also has a day-by-day Christmas game plan and 3 ready-made menus.
+
 ## Boards
 Easy Dinner Recipes for Family · 30 Minute Dinner Recipes · Easy Ground Beef Recipes · Easy Chicken Dinner Recipes · Easy Crockpot Meals · Make Ahead Freezer Meals · Budget Meals for Families · Healthy Dinner Recipes · High Protein Meals · Meal Prep Ideas for the Week · Christmas Dinner Recipes
 

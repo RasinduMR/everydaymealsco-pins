@@ -1,0 +1,358 @@
+{
+ "book": "The Easy Christmas Cookbook",
+ "price": "$9",
+ "link": "https://everydaymealsco.netlify.app/#christmas",
+ "cover": "photos/xmas_cover.jpg",
+ "recipes": [
+  {
+   "id": 1,
+   "name": "Overnight Cinnamon Roll Casserole",
+   "section": "Christmas Morning",
+   "serves": 8,
+   "prep": 15,
+   "cook": 35,
+   "chips": [
+    "Make-ahead",
+    "Kid favorite"
+   ],
+   "photo": "photos/xmas_01.jpg",
+   "blurb": "Assemble it on Christmas Eve, bake it while the stockings come down."
+  },
+  {
+   "id": 2,
+   "name": "Sausage, Egg & Hash Brown Breakfast Bake",
+   "section": "Christmas Morning",
+   "serves": 8,
+   "prep": 15,
+   "cook": 45,
+   "chips": [
+    "Make-ahead",
+    "Feeds a crowd"
+   ],
+   "photo": "photos/xmas_02.jpg",
+   "blurb": "One pan feeds the whole house, and nobody has to stand at the stove."
+  },
+  {
+   "id": 3,
+   "name": "Cranberry Orange Muffins",
+   "section": "Christmas Morning",
+   "serves": 12,
+   "prep": 10,
+   "cook": 20,
+   "chips": [
+    "30 minutes",
+    "Freezer-friendly"
+   ],
+   "photo": "photos/xmas_03.jpg",
+   "blurb": "Bright, tender and ready in half an hour. Great with coffee while the presents get opened."
+  },
+  {
+   "id": 4,
+   "name": "Gingerbread Pancakes",
+   "section": "Christmas Morning",
+   "serves": 4,
+   "prep": 10,
+   "cook": 15,
+   "chips": [
+    "25 minutes",
+    "Kid favorite"
+   ],
+   "photo": "photos/xmas_04.jpg",
+   "blurb": "Regular pancakes dressed up for Christmas with warm spices and molasses."
+  },
+  {
+   "id": 5,
+   "name": "Cranberry Brie Bites",
+   "section": "Starters & Sides",
+   "serves": 24,
+   "prep": 10,
+   "cook": 15,
+   "chips": [
+    "3 ingredients",
+    "Party starter"
+   ],
+   "photo": "photos/xmas_05.jpg",
+   "blurb": "Three ingredients, fifteen minutes, and they vanish before dinner."
+  },
+  {
+   "id": 6,
+   "name": "Creamy Make-Ahead Mashed Potatoes",
+   "section": "Starters & Sides",
+   "serves": 10,
+   "prep": 20,
+   "cook": 25,
+   "chips": [
+    "Make-ahead",
+    "Feeds a crowd"
+   ],
+   "photo": "photos/xmas_06.jpg",
+   "blurb": "Make them up to two days early. They reheat creamy, never gluey."
+  },
+  {
+   "id": 7,
+   "name": "Brown Sugar Glazed Carrots",
+   "section": "Starters & Sides",
+   "serves": 6,
+   "prep": 10,
+   "cook": 15,
+   "chips": [
+    "25 minutes",
+    "Stovetop"
+   ],
+   "photo": "photos/xmas_07.jpg",
+   "blurb": "The side dish kids actually ask for seconds of."
+  },
+  {
+   "id": 8,
+   "name": "Garlic Parmesan Green Beans",
+   "section": "Starters & Sides",
+   "serves": 6,
+   "prep": 10,
+   "cook": 15,
+   "chips": [
+    "25 minutes",
+    "Sheet pan"
+   ],
+   "photo": "photos/xmas_08.jpg",
+   "blurb": "Roasted on one sheet pan while the main dish rests."
+  },
+  {
+   "id": 9,
+   "name": "Classic Sausage & Herb Stuffing",
+   "section": "Starters & Sides",
+   "serves": 10,
+   "prep": 20,
+   "cook": 45,
+   "chips": [
+    "Make-ahead",
+    "Feeds a crowd"
+   ],
+   "photo": "photos/xmas_09.jpg",
+   "blurb": "Crisp on top, soft underneath, and baked in its own dish."
+  },
+  {
+   "id": 10,
+   "name": "Cheesy Scalloped Potatoes",
+   "section": "Starters & Sides",
+   "serves": 8,
+   "prep": 20,
+   "cook": 70,
+   "chips": [
+    "Comfort classic",
+    "Goes with ham"
+   ],
+   "photo": "photos/xmas_10.jpg",
+   "blurb": "Thin potatoes baked in a creamy garlic sauce with a bubbling top."
+  },
+  {
+   "id": 11,
+   "name": "Christmas Wreath Salad",
+   "section": "Starters & Sides",
+   "serves": 8,
+   "prep": 15,
+   "cook": 0,
+   "chips": [
+    "No cook",
+    "15 minutes"
+   ],
+   "photo": "photos/xmas_11.jpg",
+   "blurb": "A fresh, colorful break from all the rich food, arranged like a wreath."
+  },
+  {
+   "id": 12,
+   "name": "Brown Sugar & Honey Glazed Ham",
+   "section": "The Main Event",
+   "serves": 12,
+   "prep": 10,
+   "cook": 120,
+   "chips": [
+    "Feeds a crowd",
+    "5-ingredient glaze"
+   ],
+   "photo": "photos/xmas_12.jpg",
+   "blurb": "The easiest Christmas centerpiece there is. The ham is already cooked; you just glaze it."
+  },
+  {
+   "id": 13,
+   "name": "Garlic Herb Butter Roast Turkey Breast",
+   "section": "The Main Event",
+   "serves": 8,
+   "prep": 15,
+   "cook": 100,
+   "chips": [
+    "No whole bird",
+    "Juicy every time"
+   ],
+   "photo": "photos/xmas_13.jpg",
+   "blurb": "All the turkey dinner, a fraction of the time, and no giant bird to wrestle."
+  },
+  {
+   "id": 14,
+   "name": "Slow Cooker Cranberry Balsamic Pot Roast",
+   "section": "The Main Event",
+   "serves": 8,
+   "prep": 15,
+   "cook": 480,
+   "chips": [
+    "Slow cooker",
+    "15 min prep"
+   ],
+   "photo": "photos/xmas_14.jpg",
+   "blurb": "Dump it in after breakfast and dinner takes care of itself."
+  },
+  {
+   "id": 15,
+   "name": "Herb-Crusted Pork Loin with Pan Gravy",
+   "section": "The Main Event",
+   "serves": 8,
+   "prep": 15,
+   "cook": 70,
+   "chips": [
+    "Budget-friendly",
+    "Feeds a crowd"
+   ],
+   "photo": "photos/xmas_15.jpg",
+   "blurb": "Looks impressive, costs far less than beef, and slices beautifully for a crowd."
+  },
+  {
+   "id": 16,
+   "name": "Garlic Butter Beef Tenderloin",
+   "section": "The Main Event",
+   "serves": 8,
+   "prep": 15,
+   "cook": 40,
+   "chips": [
+    "Special occasion",
+    "Under 1 hour"
+   ],
+   "photo": "photos/xmas_16.jpg",
+   "blurb": "The splurge main for a small, special Christmas dinner. Simple seasoning, perfect results."
+  },
+  {
+   "id": 17,
+   "name": "Creamy Tuscan Chicken Bake",
+   "section": "The Main Event",
+   "serves": 6,
+   "prep": 10,
+   "cook": 30,
+   "chips": [
+    "40 minutes",
+    "One dish"
+   ],
+   "photo": "photos/xmas_17.jpg",
+   "blurb": "A cozy Christmas Eve dinner that is fancy enough for guests and done in 40 minutes."
+  },
+  {
+   "id": 18,
+   "name": "Spinach & Ricotta Christmas Lasagna",
+   "section": "The Main Event",
+   "serves": 10,
+   "prep": 25,
+   "cook": 50,
+   "chips": [
+    "Meatless",
+    "Make-ahead"
+   ],
+   "photo": "photos/xmas_18.jpg",
+   "blurb": "A red, white and green meatless main that keeps the vegetarians at the table happy."
+  },
+  {
+   "id": 19,
+   "name": "Soft Cut-Out Sugar Cookies",
+   "section": "Sweet Endings",
+   "serves": 30,
+   "prep": 25,
+   "cook": 9,
+   "chips": [
+    "Stays soft",
+    "Kid project"
+   ],
+   "photo": "photos/xmas_19.jpg",
+   "blurb": "They hold their shape, stay soft for days, and are made for decorating with kids."
+  },
+  {
+   "id": 20,
+   "name": "No-Bake Peppermint Bark",
+   "section": "Sweet Endings",
+   "serves": 16,
+   "prep": 15,
+   "cook": 0,
+   "chips": [
+    "No bake",
+    "Giftable"
+   ],
+   "photo": "photos/xmas_20.jpg",
+   "blurb": "Fifteen minutes of work and it doubles as a homemade gift."
+  },
+  {
+   "id": 21,
+   "name": "Easy Gingerbread Cookies",
+   "section": "Sweet Endings",
+   "serves": 24,
+   "prep": 25,
+   "cook": 10,
+   "chips": [
+    "Classic",
+    "Kid project"
+   ],
+   "photo": "photos/xmas_21.jpg",
+   "blurb": "Classic spiced gingerbread people with crisp edges and soft middles."
+  },
+  {
+   "id": 22,
+   "name": "Cranberry Orange Cheesecake Bars",
+   "section": "Sweet Endings",
+   "serves": 16,
+   "prep": 20,
+   "cook": 35,
+   "chips": [
+    "Make-ahead",
+    "Feeds a crowd"
+   ],
+   "photo": "photos/xmas_22.jpg",
+   "blurb": "All the cheesecake payoff in a pan you can slice for a crowd."
+  },
+  {
+   "id": 23,
+   "name": "Slow Cooker Hot Chocolate",
+   "section": "Sweet Endings",
+   "serves": 10,
+   "prep": 5,
+   "cook": 120,
+   "chips": [
+    "Slow cooker",
+    "5 min prep"
+   ],
+   "photo": "photos/xmas_23.jpg",
+   "blurb": "A big pot of rich hot chocolate that stays warm all through the gift opening."
+  },
+  {
+   "id": 24,
+   "name": "Leftover Ham & Potato Soup",
+   "section": "The Day After",
+   "serves": 6,
+   "prep": 10,
+   "cook": 30,
+   "chips": [
+    "Uses leftovers",
+    "One pot"
+   ],
+   "photo": "photos/xmas_24.jpg",
+   "blurb": "The best thing that happens to the ham bone. Creamy, thrifty and ready in 40 minutes."
+  },
+  {
+   "id": 25,
+   "name": "Turkey Cranberry Sliders",
+   "section": "The Day After",
+   "serves": 12,
+   "prep": 10,
+   "cook": 20,
+   "chips": [
+    "Uses leftovers",
+    "30 minutes"
+   ],
+   "photo": "photos/xmas_25.jpg",
+   "blurb": "Leftover turkey turned into warm, buttery pull-apart sandwiches."
+  }
+ ]
+}
