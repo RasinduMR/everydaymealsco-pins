@@ -1526,6 +1526,318 @@
    "link": "https://everydaymealsco.netlify.app/recipes/cheesy-baked-ziti.html",
    "board": "Make Ahead Freezer Meals",
    "when": "2026-12-15 21:30"
+  },
+  {
+   "file": "p104_xmas_make_ahead_info",
+   "style": "infolist",
+   "recipes": [
+    "xmas_01",
+    "xmas_02",
+    "xmas_06",
+    "xmas_09",
+    "xmas_12",
+    "xmas_14",
+    "xmas_18",
+    "xmas_22",
+    "xmas_23",
+    "xmas_24"
+   ],
+   "title": "10 Make-Ahead Christmas Recipes for Hosting a Crowd: Easy Breakfast, Dinner and Dessert Ideas",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-16 00:30"
+  },
+  {
+   "file": "p105_korean_beef_xmas_week_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b1_25"
+   ],
+   "title": "17-Minute Korean Ground Beef Bowls: Easy Dinner for Busy Parents on Hectic Christmas Week Nights",
+   "link": "https://everydaymealsco.netlify.app/recipes/korean-ground-beef-bowls.html",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-16 02:30"
+  },
+  {
+   "file": "p106_xmas_eve_big_family_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_04",
+    "b2_09",
+    "b2_16",
+    "b2_13",
+    "b2_14",
+    "b3_13"
+   ],
+   "title": "6 Christmas Eve Dinner Ideas That Feed a Big Family + Free Weekly Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-16 05:30"
+  },
+  {
+   "file": "p107_xmas_ham_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "xmas_12"
+   ],
+   "title": "Easy Brown Sugar Honey Glazed Ham: Foolproof Christmas Dinner for First-Time Hosts (Feeds 12)",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-16 06:30"
+  },
+  {
+   "file": "p108_cheap_january_week",
+   "style": "weekplan",
+   "recipes": [
+    "b3_17",
+    "b3_10",
+    "b3_02",
+    "b3_19",
+    "b3_23",
+    "b3_22",
+    "b3_21"
+   ],
+   "title": "Cheap January Meal Plan: 7 Budget Family Dinners for About $8 Each After the Holidays (Free)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-16 07:30"
+  },
+  {
+   "file": "p109_xmas_week_crockpot_info",
+   "style": "infolist",
+   "recipes": [
+    "b2_01",
+    "b2_02",
+    "b2_03",
+    "b2_04",
+    "b2_05",
+    "b2_06",
+    "b2_07",
+    "b2_08"
+   ],
+   "title": "8 Easy Crockpot Dinners for Christmas Week: Dump and Go Slow Cooker Meals for Busy Families",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-16 08:30"
+  },
+  {
+   "file": "p110_hamburger_potato_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_11"
+   ],
+   "title": "Cheesy Hamburger Potato Casserole for About $9: Kid-Friendly Ground Beef Dinner That Feeds 6",
+   "link": "https://everydaymealsco.netlify.app/recipes/hamburger-potato-casserole.html",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-16 21:30"
+  },
+  {
+   "file": "p111_xmas_make_ahead_roundup",
+   "style": "roundup",
+   "recipes": [
+    "xmas_01",
+    "xmas_02",
+    "xmas_06",
+    "xmas_09",
+    "xmas_18",
+    "xmas_22"
+   ],
+   "title": "6 Make-Ahead Christmas Dishes for Busy Moms: Prep on Christmas Eve, Relax All Day",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-17 00:30"
+  },
+  {
+   "file": "p112_kids_xmas_break_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_13",
+    "b1_22",
+    "b1_15",
+    "b1_09",
+    "b1_10",
+    "b3_03",
+    "b2_08",
+    "b2_24",
+    "b1_21",
+    "b3_09"
+   ],
+   "title": "10 Kid-Friendly Dinners for Christmas Break: Easy Picky-Eater Approved Family Meals",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-17 02:30"
+  },
+  {
+   "file": "p113_cranberry_pot_roast_heroA",
+   "style": "heroA",
+   "recipes": [
+    "xmas_14"
+   ],
+   "title": "Slow Cooker Cranberry Balsamic Pot Roast: Easy Crockpot Christmas Dinner with 15 Minutes of Prep",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-17 05:30"
+  },
+  {
+   "file": "p114_cheap_xmas_week_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b3_12",
+    "b3_16",
+    "b3_17",
+    "b3_08",
+    "b3_15",
+    "b3_03"
+   ],
+   "title": "6 Cheap Christmas Week Dinners That Feed 6 for About $10 + Free Budget Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-17 06:30"
+  },
+  {
+   "file": "p115_freezer_before_xmas_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b2_cover"
+   ],
+   "title": "Stock the Freezer Before Christmas: 25 Make-Ahead Freezer Meals for Guests and New Parents",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-17 07:30"
+  },
+  {
+   "file": "p116_meal_prep_lunch_week",
+   "style": "weekplan",
+   "recipes": [
+    "b2_21",
+    "b4_12",
+    "b4_09",
+    "b1_09",
+    "b4_22",
+    "b2_10",
+    "b4_24"
+   ],
+   "title": "Meal Prep Week That Doubles as Lunch: 7 Easy Dinners to Pack as Leftovers (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Meal Prep Ideas for the Week",
+   "when": "2026-12-17 08:30"
+  },
+  {
+   "file": "p117_white_chicken_chili_card",
+   "style": "card",
+   "recipes": [
+    "b2_07"
+   ],
+   "title": "Creamy Crockpot White Chicken Chili: Freezer-Friendly Soup Season Dinner That Serves 6",
+   "link": "https://everydaymealsco.netlify.app/recipes/creamy-white-chicken-chili.html",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-17 21:30"
+  },
+  {
+   "file": "p118_beef_tenderloin_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "xmas_16"
+   ],
+   "title": "Foolproof Garlic Butter Beef Tenderloin: Easy Christmas Dinner Main for Beginners in Under 1 Hour",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-18 00:30"
+  },
+  {
+   "file": "p119_xmas_week_chicken_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_01",
+    "b1_03",
+    "b1_11",
+    "b1_24",
+    "b1_07",
+    "b1_09"
+   ],
+   "title": "6 Easy 30-Minute Chicken Dinners for Busy Working Parents During Christmas Week + Free Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-18 02:30"
+  },
+  {
+   "file": "p120_xmas_dinner_menu_info",
+   "style": "infolist",
+   "recipes": [
+    "xmas_13",
+    "xmas_15",
+    "xmas_17",
+    "xmas_10",
+    "xmas_07",
+    "xmas_08",
+    "xmas_11",
+    "xmas_05",
+    "xmas_19",
+    "xmas_25"
+   ],
+   "title": "10 Easy Christmas Dinner Recipes for a Big Family: Mains, Sides and Desserts Everyone Loves",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-18 05:30"
+  },
+  {
+   "file": "p121_marry_me_chicken_card",
+   "style": "card",
+   "recipes": [
+    "b1_18"
+   ],
+   "title": "Skillet Marry Me Chicken: Cozy 25-Minute Date Night Dinner for Two at Home",
+   "link": "https://everydaymealsco.netlify.app/recipes/skillet-marry-me-chicken.html",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-18 06:30"
+  },
+  {
+   "file": "p122_xmas_week_plan",
+   "style": "weekplan",
+   "recipes": [
+    "b2_01",
+    "b1_04",
+    "b2_11",
+    "b1_16",
+    "b3_18",
+    "b2_12",
+    "b2_04"
+   ],
+   "title": "Christmas Week Dinner Plan: 7 Easy Family Dinners for Busy Moms (Free Printable Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-18 07:30"
+  },
+  {
+   "file": "p123_new_year_hp_info",
+   "style": "infolist",
+   "recipes": [
+    "b4_03",
+    "b4_04",
+    "b4_05",
+    "b4_08",
+    "b4_09",
+    "b4_14",
+    "b4_16",
+    "b4_18",
+    "b4_21",
+    "b4_22"
+   ],
+   "title": "10 High-Protein Dinners for a New Year Reset: Easy Meals with 22-43g Protein for Gym Days",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "High Protein Meals",
+   "when": "2026-12-18 08:30"
+  },
+  {
+   "file": "p124_lasagna_xmas_eve_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b4_25"
+   ],
+   "title": "Make-Ahead Cottage Cheese Lasagna Bake for Christmas Eve: Easy High-Protein Dinner That Feeds 6",
+   "link": "https://everydaymealsco.netlify.app/recipes/cottage-cheese-lasagna-bake.html",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-18 21:30"
   }
  ]
 }
