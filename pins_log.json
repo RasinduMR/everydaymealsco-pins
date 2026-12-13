@@ -1838,6 +1838,312 @@
    "link": "https://everydaymealsco.netlify.app/recipes/cottage-cheese-lasagna-bake.html",
    "board": "Make Ahead Freezer Meals",
    "when": "2026-12-18 21:30"
+  },
+  {
+   "file": "p125_xmas_prep_ahead_info",
+   "style": "infolist",
+   "recipes": [
+    "xmas_01",
+    "xmas_02",
+    "xmas_03",
+    "xmas_04",
+    "xmas_05",
+    "xmas_06",
+    "xmas_09",
+    "xmas_11",
+    "xmas_20",
+    "xmas_22"
+   ],
+   "title": "10 Make-Ahead Christmas Recipes for Busy Moms: Breakfast Casserole, Sides and Desserts to Prep Ahead",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-19 00:30"
+  },
+  {
+   "file": "p126_breakfast_bake_xmas_heroA",
+   "style": "heroA",
+   "recipes": [
+    "xmas_02"
+   ],
+   "title": "Christmas Morning Breakfast Casserole: Sausage, Egg and Hash Brown Bake That Feeds a Big Family",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-19 02:30"
+  },
+  {
+   "file": "p127_xmas_week_crockpot_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_01",
+    "b2_02",
+    "b2_03",
+    "b2_06",
+    "b2_05",
+    "b2_08"
+   ],
+   "title": "6 Dump and Go Crockpot Dinners for the Week Before Christmas: Slow Cooker Meals for Working Parents",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-19 05:30"
+  },
+  {
+   "file": "p128_hash_xmas_brunch_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "b3_25"
+   ],
+   "title": "Christmas Brunch on a Budget: One-Pan Potato, Pepper and Egg Breakfast Hash for About $7",
+   "link": "https://everydaymealsco.netlify.app/recipes/potato-pepper-and-egg-breakfast-hash.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-19 06:30"
+  },
+  {
+   "file": "p129_new_year_protein_week",
+   "style": "weekplan",
+   "recipes": [
+    "b4_03",
+    "b4_08",
+    "b4_11",
+    "b4_17",
+    "b4_04",
+    "b4_09",
+    "b4_12"
+   ],
+   "title": "New Year Reset Meal Plan: 7 Easy High-Protein Dinners for the Gym Crowd (Free Printable Week Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "High Protein Meals",
+   "when": "2026-12-19 07:30"
+  },
+  {
+   "file": "p130_beef_broccoli_xmas_card",
+   "style": "card",
+   "recipes": [
+    "b1_02"
+   ],
+   "title": "15-Minute Beef and Broccoli: Better Than Takeout Dinner for Hectic Christmas Week Nights",
+   "link": "https://everydaymealsco.netlify.app/recipes/15-minute-beef-and-broccoli.html",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-19 08:30"
+  },
+  {
+   "file": "p131_picky_kids_beef_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_04",
+    "b1_10",
+    "b3_09",
+    "b1_15",
+    "b3_10",
+    "b1_20"
+   ],
+   "title": "6 Easy Ground Beef Dinners Picky Kids Love: Cheap 30-Minute Family Meals for School Nights",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-19 21:30"
+  },
+  {
+   "file": "p132_xmas_cookbook_magazine",
+   "style": "magazine",
+   "recipes": [
+    "xmas_cover"
+   ],
+   "title": "The Easy Christmas Cookbook: 25 Stress-Free Recipes, 3 Ready-Made Menus and a Day-by-Day Game Plan",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-20 00:30"
+  },
+  {
+   "file": "p133_korean_beef_xmas_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b1_25"
+   ],
+   "title": "Korean Ground Beef Bowls in 17 Minutes: Easy Dinner for Busy Moms the Week Before Christmas",
+   "link": "https://everydaymealsco.netlify.app/recipes/korean-ground-beef-bowls.html",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-20 02:30"
+  },
+  {
+   "file": "p134_xmas_kids_help_info",
+   "style": "infolist",
+   "recipes": [
+    "xmas_04",
+    "xmas_19",
+    "xmas_21",
+    "xmas_01",
+    "xmas_03",
+    "xmas_25",
+    "xmas_23",
+    "xmas_20",
+    "xmas_08",
+    "xmas_07"
+   ],
+   "title": "10 Christmas Recipes Kids Can Help Make: Sugar Cookies, Gingerbread Pancakes and Family Favorites",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-20 05:30"
+  },
+  {
+   "file": "p135_freezer_before_xmas_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_09",
+    "b2_18",
+    "b2_22",
+    "b2_16",
+    "b2_10",
+    "b2_17"
+   ],
+   "title": "6 Freezer Meals to Make Before Christmas Guests Arrive: Easy Make-Ahead Dinners That Feed a Crowd",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-20 06:30"
+  },
+  {
+   "file": "p136_xmas_break_kids_week",
+   "style": "weekplan",
+   "recipes": [
+    "b1_13",
+    "b3_03",
+    "b1_22",
+    "b2_08",
+    "b3_09",
+    "b1_21",
+    "b2_24"
+   ],
+   "title": "Christmas Break Dinner Plan: 7 Kid-Friendly Dinners for Picky Eaters While School Is Out (Free Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-20 07:30"
+  },
+  {
+   "file": "p137_cheeseburger_pasta_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_09"
+   ],
+   "title": "Homemade Cheeseburger Pasta for About $9: Cheap One-Pot Dinner That Feeds 6 Hungry Kids",
+   "link": "https://everydaymealsco.netlify.app/recipes/homemade-cheeseburger-pasta.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-20 08:30"
+  },
+  {
+   "file": "p138_january_protein_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b4_06",
+    "b4_16",
+    "b4_10",
+    "b4_18",
+    "b4_13",
+    "b4_15"
+   ],
+   "title": "6 High-Protein Dinners for January: Easy 30-Minute Meals with 35-50g Protein for Fitness Goals",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "High Protein Meals",
+   "when": "2026-12-20 21:30"
+  },
+  {
+   "file": "p139_xmas_eve_crowd_roundup",
+   "style": "roundup",
+   "recipes": [
+    "xmas_14",
+    "xmas_18",
+    "xmas_17",
+    "xmas_10",
+    "xmas_15",
+    "xmas_06"
+   ],
+   "title": "6 Easy Christmas Eve Dinner Ideas for a Big Family: Make-Ahead Lasagna, Pot Roast and Cozy Sides",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-21 00:30"
+  },
+  {
+   "file": "p140_tuscan_bake_xmas_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "xmas_17"
+   ],
+   "title": "Creamy Tuscan Chicken Bake: Easy Christmas Dinner for Two in 40 Minutes, One Dish",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-21 02:30"
+  },
+  {
+   "file": "p141_one_pan_xmas_week_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_01",
+    "b1_05",
+    "b1_07",
+    "b1_12",
+    "b1_14",
+    "b1_17",
+    "b1_19",
+    "b1_23",
+    "b1_08",
+    "b1_06"
+   ],
+   "title": "10 One-Pan Dinners in 30 Minutes for Christmas Week: Easy Meals with Hardly Any Dishes",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-21 05:30"
+  },
+  {
+   "file": "p142_lentil_soup_january_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b2_25"
+   ],
+   "title": "Cheap January Soup: Italian Sausage and Lentil Soup That Feeds 8 and Freezes for Meal Prep",
+   "link": "https://everydaymealsco.netlify.app/recipes/italian-sausage-and-lentil-soup.html",
+   "board": "Healthy Dinner Recipes",
+   "when": "2026-12-21 06:30"
+  },
+  {
+   "file": "p143_new_year_budget_week",
+   "style": "weekplan",
+   "recipes": [
+    "b3_17",
+    "b3_19",
+    "b3_18",
+    "b3_21",
+    "b3_12",
+    "b3_20",
+    "b3_23"
+   ],
+   "title": "Cheap New Year Week of Dinners: 7 Budget Family Meals for $5 to $9 After the Holidays (Free Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-21 07:30"
+  },
+  {
+   "file": "p144_burritos_xmas_morning_card",
+   "style": "card",
+   "recipes": [
+    "b2_15"
+   ],
+   "title": "Make-Ahead Freezer Breakfast Burritos: Easy Christmas Morning Breakfast for Meal Preppers (Makes 10)",
+   "link": "https://everydaymealsco.netlify.app/recipes/make-ahead-breakfast-burritos.html",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-21 08:30"
+  },
+  {
+   "file": "p145_cheap_january_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b3_01",
+    "b3_08",
+    "b3_16",
+    "b3_13",
+    "b3_04",
+    "b3_15"
+   ],
+   "title": "6 Cheap January Dinners That Feed 6 for About $10: Easy Big Family Meals After the Holidays",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-21 21:30"
   }
  ]
 }
