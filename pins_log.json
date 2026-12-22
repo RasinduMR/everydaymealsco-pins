@@ -2459,6 +2459,307 @@
    "link": "https://everydaymealsco.netlify.app/#free",
    "board": "Easy Dinner Recipes for Family",
    "when": "2026-12-24 21:30"
+  },
+  {
+   "file": "p167_xmas_day_menu_info",
+   "style": "infolist",
+   "recipes": [
+    "xmas_01",
+    "xmas_02",
+    "xmas_04",
+    "xmas_03",
+    "xmas_06",
+    "xmas_08",
+    "xmas_12",
+    "xmas_14",
+    "xmas_22",
+    "xmas_23"
+   ],
+   "title": "Easy Christmas Day Menu: 10 Kid-Friendly Recipes from Christmas Morning Breakfast to Dessert",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Christmas Dinner Recipes",
+   "when": "2026-12-25 00:30"
+  },
+  {
+   "file": "p168_xmas_breakfast_bake_heroA",
+   "style": "heroA",
+   "recipes": [
+    "xmas_02"
+   ],
+   "title": "Make-Ahead Christmas Breakfast Casserole: Sausage, Egg and Hash Brown Bake That Feeds a Big Family",
+   "link": "https://everydaymealsco.netlify.app/#christmas",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-25 02:30"
+  },
+  {
+   "file": "p169_xmas_day_make_ahead_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_04",
+    "b2_11",
+    "b2_09",
+    "b2_14",
+    "b2_13",
+    "b2_16"
+   ],
+   "title": "6 No-Stress Christmas Dinner Ideas for Busy Parents: Make-Ahead Lasagna, Pot Roast and Casseroles",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-25 05:30"
+  },
+  {
+   "file": "p170_marry_me_xmas_for_two_card",
+   "style": "card",
+   "recipes": [
+    "b1_18"
+   ],
+   "title": "Skillet Marry Me Chicken: Easy Christmas Eve Dinner for Two in 25 Minutes",
+   "link": "https://everydaymealsco.netlify.app/recipes/skillet-marry-me-chicken.html",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-25 06:30"
+  },
+  {
+   "file": "p171_lazy_holiday_crockpot_week",
+   "style": "weekplan",
+   "recipes": [
+    "b2_08",
+    "b2_07",
+    "b2_10",
+    "b2_19",
+    "b2_01",
+    "b2_05",
+    "b2_21"
+   ],
+   "title": "The Lazy Week After Christmas: 7 Dump-and-Go Crockpot Dinners Until New Year (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-25 07:30"
+  },
+  {
+   "file": "p172_january_fast_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b1_cover"
+   ],
+   "title": "25 Fast January Dinners in 30 Minutes or Less: Easy One-Pan Meals for Beginners",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-25 08:30"
+  },
+  {
+   "file": "p173_beef_after_holidays_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b3_12",
+    "b3_17",
+    "b3_10",
+    "b3_16",
+    "b3_11",
+    "b1_20"
+   ],
+   "title": "6 Cheap Ground Beef Dinners That Feed 6 After the Holidays: Big Family Budget Meals + Free Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-25 21:30"
+  },
+  {
+   "file": "p174_beef_30min_moms_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_25",
+    "b1_02",
+    "b4_11",
+    "b4_15",
+    "b1_04",
+    "b1_20",
+    "b3_09",
+    "b1_10",
+    "b3_10",
+    "b3_17"
+   ],
+   "title": "10 Ground Beef Dinners in 30 Minutes or Less for Busy Moms: Easy Weeknight Family Meals",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-26 00:30"
+  },
+  {
+   "file": "p175_lasagna_new_year_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b4_25"
+   ],
+   "title": "High-Protein Cottage Cheese Lasagna Bake: 42g Protein Comfort Food for New Year Gym Goals",
+   "link": "https://everydaymealsco.netlify.app/recipes/cottage-cheese-lasagna-bake.html",
+   "board": "High Protein Meals",
+   "when": "2026-12-26 02:30"
+  },
+  {
+   "file": "p176_soup_season_crockpot_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_07",
+    "b2_06",
+    "b2_19",
+    "b2_03",
+    "b2_02",
+    "b2_20"
+   ],
+   "title": "6 Dump-and-Go Crockpot Soups and Chilis for January Soup Season + Free Weekly Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-26 05:30"
+  },
+  {
+   "file": "p177_lentil_soup_freezer_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "b2_25"
+   ],
+   "title": "Big-Batch Italian Sausage and Lentil Soup for Meal Prep: Feeds 8 and Freezes for Busy Weeks",
+   "link": "https://everydaymealsco.netlify.app/recipes/italian-sausage-and-lentil-soup.html",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-26 06:30"
+  },
+  {
+   "file": "p178_dinners_for_two_week",
+   "style": "weekplan",
+   "recipes": [
+    "b1_05",
+    "b1_03",
+    "b1_06",
+    "b1_24",
+    "b1_09",
+    "b1_19",
+    "b1_18"
+   ],
+   "title": "A Week of Easy Dinners for Two: 7 Date-Night-Worthy Meals in 30 Minutes (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-26 07:30"
+  },
+  {
+   "file": "p179_fried_rice_kids_card",
+   "style": "card",
+   "recipes": [
+    "b1_21"
+   ],
+   "title": "Better-Than-Takeout Chicken Fried Rice Picky Kids Love: Easy 22-Minute Family Dinner",
+   "link": "https://everydaymealsco.netlify.app/recipes/better-than-takeout-chicken-fried-rice.html",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-26 08:30"
+  },
+  {
+   "file": "p180_cheap_january_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b3_cover"
+   ],
+   "title": "Cheap January Dinners: 25 Budget Family Meals for $5 to $10 After the Holidays",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-26 21:30"
+  },
+  {
+   "file": "p181_picky_kids_chicken_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_13",
+    "b1_22",
+    "b1_09",
+    "b3_03",
+    "b2_24",
+    "b3_01"
+   ],
+   "title": "6 Easy Chicken Dinners Even Picky Kids Will Eat: Quesadillas, Flatbread Pizzas and Cheesy Rice",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-27 00:30"
+  },
+  {
+   "file": "p182_new_year_brunch_hash_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b3_25"
+   ],
+   "title": "Easy New Year's Day Brunch: One-Pan Potato, Pepper and Egg Hash for About $7",
+   "link": "https://everydaymealsco.netlify.app/recipes/potato-pepper-and-egg-breakfast-hash.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-27 02:30"
+  },
+  {
+   "file": "p183_nye_crowd_info",
+   "style": "infolist",
+   "recipes": [
+    "b2_05",
+    "b2_08",
+    "b2_10",
+    "b1_13",
+    "b1_22",
+    "b1_07",
+    "b2_03",
+    "b2_11",
+    "b2_18",
+    "b3_16"
+   ],
+   "title": "10 Easy New Year's Eve Dinners for a Crowd: Pulled Pork, Meatball Subs and More for Big Families",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-27 05:30"
+  },
+  {
+   "file": "p184_tuscan_pasta_date_card",
+   "style": "card",
+   "recipes": [
+    "b1_03"
+   ],
+   "title": "Creamy Tuscan Chicken Pasta: Easy Date Night Dinner at Home for Two in 25 Minutes",
+   "link": "https://everydaymealsco.netlify.app/recipes/creamy-tuscan-chicken-pasta.html",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-27 06:30"
+  },
+  {
+   "file": "p185_protein_meal_prep_week",
+   "style": "weekplan",
+   "recipes": [
+    "b4_03",
+    "b4_12",
+    "b4_04",
+    "b4_08",
+    "b4_09",
+    "b4_14",
+    "b4_05"
+   ],
+   "title": "Meal Prep Sunday High-Protein Week: 7 Easy Dinners with 35 to 43g Protein (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Meal Prep Ideas for the Week",
+   "when": "2026-12-27 07:30"
+  },
+  {
+   "file": "p186_broccoli_potato_soup_card",
+   "style": "card",
+   "recipes": [
+    "b3_24"
+   ],
+   "title": "Cheesy Broccoli Potato Soup for About $8: Cozy Budget Soup Season Dinner That Feeds 6",
+   "link": "https://everydaymealsco.netlify.app/recipes/cheesy-broccoli-potato-soup.html",
+   "board": "Healthy Dinner Recipes",
+   "when": "2026-12-27 08:30"
+  },
+  {
+   "file": "p187_january_freezer_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_22",
+    "b2_23",
+    "b2_17",
+    "b2_12",
+    "b2_14",
+    "b2_18"
+   ],
+   "title": "6 Freezer Meals to Stock Up for January: Easy Make-Ahead Dinners for New Parents + Free Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-27 21:30"
   }
  ]
 }
