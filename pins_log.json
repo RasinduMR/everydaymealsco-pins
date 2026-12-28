@@ -2760,6 +2760,297 @@
    "link": "https://everydaymealsco.netlify.app/#free",
    "board": "Make Ahead Freezer Meals",
    "when": "2026-12-27 21:30"
+  },
+  {
+   "file": "p188_egg_fried_rice_college_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_20"
+   ],
+   "title": "Cheap Egg Fried Rice for About $5: Easy First Recipe for College Students in 17 Minutes",
+   "link": "https://everydaymealsco.netlify.app/recipes/egg-fried-rice.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-29 00:30"
+  },
+  {
+   "file": "p189_korean_beef_busy_parents_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "b1_25"
+   ],
+   "title": "17-Minute Korean Ground Beef Bowls: Fast Weeknight Dinner for Busy Working Parents",
+   "link": "https://everydaymealsco.netlify.app/recipes/korean-ground-beef-bowls.html",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-29 02:30"
+  },
+  {
+   "file": "p190_nye_kids_party_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b1_13",
+    "b1_22",
+    "b2_08",
+    "b3_10",
+    "b2_05",
+    "b1_15"
+   ],
+   "title": "6 Kid-Friendly New Year's Eve Dinners: Easy Party Food Picky Kids Will Eat + Free Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-29 05:30"
+  },
+  {
+   "file": "p191_cheap_january_info",
+   "style": "infolist",
+   "recipes": [
+    "b3_20",
+    "b3_18",
+    "b3_19",
+    "b3_21",
+    "b3_17",
+    "b3_10",
+    "b3_23",
+    "b3_12",
+    "b3_03",
+    "b3_22"
+   ],
+   "title": "10 Cheap January Dinners for $5 to $10: Budget Family Meals After the Holidays",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-29 06:30"
+  },
+  {
+   "file": "p192_busy_weeknights_week",
+   "style": "weekplan",
+   "recipes": [
+    "b4_03",
+    "b1_14",
+    "b4_15",
+    "b1_11",
+    "b4_18",
+    "b1_10",
+    "b4_16"
+   ],
+   "title": "Meal Prep Dinner Week: 7 Easy Dinners You Prep on Sunday and Cook in 25 Minutes (Free Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Meal Prep Ideas for the Week",
+   "when": "2026-12-29 07:30"
+  },
+  {
+   "file": "p193_new_parent_freezer_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b2_cover"
+   ],
+   "title": "Fill the Freezer for January: 25 Make-Ahead Freezer Meals for New Parents",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Make Ahead Freezer Meals",
+   "when": "2026-12-29 08:30"
+  },
+  {
+   "file": "p194_tortellini_soup_one_pot_card",
+   "style": "card",
+   "recipes": [
+    "b1_16"
+   ],
+   "title": "Creamy Tomato Tortellini Soup: One-Pot 20-Minute Dinner with Hardly Any Dishes",
+   "link": "https://everydaymealsco.netlify.app/recipes/creamy-tomato-tortellini-soup.html",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-29 21:30"
+  },
+  {
+   "file": "p195_buffalo_pasta_big_family_card",
+   "style": "card",
+   "recipes": [
+    "b3_07"
+   ],
+   "title": "Buffalo Chicken Pasta for About $9: Easy Comfort Food Dinner That Feeds a Big Family of 6",
+   "link": "https://everydaymealsco.netlify.app/recipes/buffalo-chicken-pasta.html",
+   "board": "Easy Chicken Dinner Recipes",
+   "when": "2026-12-30 00:30"
+  },
+  {
+   "file": "p196_winter_soups_budget_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_20",
+    "b2_21",
+    "b3_19",
+    "b3_04",
+    "b4_24",
+    "b3_24"
+   ],
+   "title": "6 Cheap Soups That Feed a Family: Cozy Soup Season Dinners Under $10 + Free Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-30 02:30"
+  },
+  {
+   "file": "p197_protein_meal_prep_info",
+   "style": "infolist",
+   "recipes": [
+    "b4_01",
+    "b4_06",
+    "b4_10",
+    "b4_04",
+    "b4_03",
+    "b4_12",
+    "b4_08",
+    "b4_11",
+    "b4_16",
+    "b4_13"
+   ],
+   "title": "10 High-Protein Dinners for Meal Prep: Gym-Day Meals with 30g+ Protein",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "High Protein Meals",
+   "when": "2026-12-30 05:30"
+  },
+  {
+   "file": "p198_nye_date_night_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b1_cover"
+   ],
+   "title": "New Year's Eve Dinner for Two at Home: Easy Date Night Recipes in 30 Minutes",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-30 06:30"
+  },
+  {
+   "file": "p199_cheap_january_week",
+   "style": "weekplan",
+   "recipes": [
+    "b3_01",
+    "b3_17",
+    "b3_18",
+    "b3_12",
+    "b3_08",
+    "b3_15",
+    "b3_20"
+   ],
+   "title": "Cheap January Week of Dinners: 7 Family Meals for $5 to $10 Each (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-30 07:30"
+  },
+  {
+   "file": "p200_taco_skillet_picky_kids_card",
+   "style": "card",
+   "recipes": [
+    "b1_04"
+   ],
+   "title": "Ground Beef Taco Skillet: One-Pan Picky Eater Approved Dinner in 25 Minutes",
+   "link": "https://everydaymealsco.netlify.app/recipes/ground-beef-taco-skillet.html",
+   "board": "Easy Ground Beef Recipes",
+   "when": "2026-12-30 08:30"
+  },
+  {
+   "file": "p201_pork_chops_beginner_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_14"
+   ],
+   "title": "Smothered Pork Chops and Rice for About $10: Easy First Recipe for Beginner Cooks",
+   "link": "https://everydaymealsco.netlify.app/recipes/smothered-pork-chops-and-rice.html",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-30 21:30"
+  },
+  {
+   "file": "p202_nyd_crockpot_roundup",
+   "style": "roundup",
+   "recipes": [
+    "b2_02",
+    "b2_04",
+    "b2_06",
+    "b2_03",
+    "b2_01",
+    "b2_19"
+   ],
+   "title": "6 Lazy New Year's Day Crockpot Dinners: Dump and Go Slow Cooker Meals + Free Meal Plan",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Crockpot Meals",
+   "when": "2026-12-31 00:30"
+  },
+  {
+   "file": "p203_lasagna_protein_reset_heroA",
+   "style": "heroA",
+   "recipes": [
+    "b4_25"
+   ],
+   "title": "New Year Protein Reset: Cottage Cheese Lasagna Bake with 42g Protein That Feeds 6",
+   "link": "https://everydaymealsco.netlify.app/recipes/cottage-cheese-lasagna-bake.html",
+   "board": "High Protein Meals",
+   "when": "2026-12-31 02:30"
+  },
+  {
+   "file": "p204_30min_busy_parents_info",
+   "style": "infolist",
+   "recipes": [
+    "b1_01",
+    "b1_02",
+    "b1_03",
+    "b1_05",
+    "b1_07",
+    "b1_09",
+    "b1_18",
+    "b1_19",
+    "b1_20",
+    "b1_21"
+   ],
+   "title": "10 30-Minute Dinners for Busy Parents: Easy Weeknight Meals from 13 to 30 Minutes",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "30 Minute Dinner Recipes",
+   "when": "2026-12-31 05:30"
+  },
+  {
+   "file": "p205_lentil_soup_meal_prep_heroA2",
+   "style": "heroA2",
+   "recipes": [
+    "b2_25"
+   ],
+   "title": "Sunday Meal Prep Italian Sausage and Lentil Soup: 8 Freezer-Friendly Bowls from One Pot",
+   "link": "https://everydaymealsco.netlify.app/recipes/italian-sausage-and-lentil-soup.html",
+   "board": "Meal Prep Ideas for the Week",
+   "when": "2026-12-31 06:30"
+  },
+  {
+   "file": "p206_picky_kids_january_week",
+   "style": "weekplan",
+   "recipes": [
+    "b1_13",
+    "b3_09",
+    "b1_22",
+    "b2_18",
+    "b3_03",
+    "b1_15",
+    "b2_16"
+   ],
+   "title": "Picky Eater Week: 7 Kid-Friendly Dinners for the First Week of January (Free Meal Plan)",
+   "link": "https://everydaymealsco.netlify.app/#free",
+   "board": "Easy Dinner Recipes for Family",
+   "when": "2026-12-31 07:30"
+  },
+  {
+   "file": "p207_new_year_reset_magazine",
+   "style": "magazine",
+   "recipes": [
+    "b4_cover"
+   ],
+   "title": "New Year Reset: 25 High-Protein Family Dinners for 2027 (No Diet Food)",
+   "link": "https://everydaymealsco.netlify.app/#books",
+   "board": "Healthy Dinner Recipes",
+   "when": "2026-12-31 08:30"
+  },
+  {
+   "file": "p208_cheesy_chicken_rice_big_family_cost",
+   "style": "cost",
+   "recipes": [
+    "b3_01"
+   ],
+   "title": "One-Pot Cheesy Chicken and Rice for About $9: Budget Dinner That Feeds a Big Family of 6",
+   "link": "https://everydaymealsco.netlify.app/recipes/one-pot-cheesy-chicken-and-rice.html",
+   "board": "Budget Meals for Families",
+   "when": "2026-12-31 21:30"
   }
  ]
 }
